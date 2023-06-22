@@ -38,5 +38,45 @@ CarimbarMensagens( variavel )
 ```sh
 Concatenar( variavel1 , variavel2 )
 ```
-
-
+### VirarTexto
+#### Transforma o *número* no primeiro parâmetro em *texto*.
+```sh
+VirarTexto( variavel1 )
+```
+## Texto:Console
+### AbrirConsole
+#### Tarefa que quando executada abre o painel de console.
+```sh
+AbrirConsole()
+```
+### Escrever
+#### Tarefa que define o conteúdo no console para o *texto* informado no primeiro parâmetro.
+```sh
+Escrever( var1 )
+```
+### EscreverLinha
+#### Tarefa que adiciona uma linha no console com o *texto* informado no primeiro parâmetro.
+```sh
+EscreverLinha( var1 )
+```
+### LimparConsole
+#### Tarefa que quando executada limpa o painel de console.
+```sh
+LimparConsole()
+```
+## Texto:Registro
+### LimparRegistro
+#### Tarefa que quando executada limpa o arquivo de registro.
+```sh
+LimparRegistro()
+```
+### Registrar
+#### Tarefa que define o conteúdo no arquivo de registro para o *texto* informado no primeiro parâmetro.
+```sh
+Registrar( var1 )
+```
+### RegistrarLinha
+#### Tarefa que adiciona uma linha no arquivo de registro com o *texto* informado no primeiro parâmetro.
+```sh
+RegistrarLinha( var1 )
+```
