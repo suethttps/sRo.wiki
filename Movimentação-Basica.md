@@ -17,7 +17,7 @@ Enquanto(variavel) farei {
 }
 ```
 ### se, senao, senao se
-#### se é basicamente if e else sendo (se if), (senao else), (senao se else if)
+#### se é basicamente if e else sendo (se, if), (senao, else), (senao se, else if)
 ```sh
 se (variavel) {
 }
