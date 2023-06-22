@@ -27,6 +27,16 @@ Esperar(1000)
 se (variavel) {
 }
 ```
-
+## Texto
+### CarimbarMensagens
+#### Tarefa que ativa/desativa o "carimbo" de horário em mensagens impressas pelo *booleano* informado no primeiro parâmetro.
+```sh
+CarimbarMensagens( variavel )
+```
+### Concatenar
+#### Tarefa que junta dois textos diferentes em apenas um texto.
+```sh
+Concatenar( variavel1 , variavel2 )
+```
 
 
