@@ -1,3 +1,3 @@
 # Andar
-TravarMotor("Nome do Motor",falso)
-Motor("Nome do Motor", Força ex: 50)
+```sh
+Motor("Nome do Motor", 100)
