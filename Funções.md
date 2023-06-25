@@ -80,3 +80,4 @@ Registrar( var1 )
 ```sh
 RegistrarLinha( var1 )
 ```
+
