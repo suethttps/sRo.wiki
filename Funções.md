@@ -98,6 +98,6 @@ Esperar( var1 )
 ```
 ### Pausa
 #### Tarefa que pausa a execução do programa e espera um determinado tempo para voltar, representado pelo *número* no primeiro parâmetro em milissegundos.
-´´´sh
+```sh
 Pausa( var1 )
-´´´
+```
