@@ -83,7 +83,7 @@ RegistrarLinha( var1 )
 ## Tempo
 ### CarimboHora
 #### Retorna um *número* que representa o valor em segundos que se passaram desde 01/01/1970. Pode ser usado para criar contagem temporal.
-´´´sh
+```sh
 CarimboHora()
 ```
 ### CarimboMilissegundo
