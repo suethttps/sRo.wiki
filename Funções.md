@@ -80,4 +80,24 @@ Registrar( var1 )
 ```sh
 RegistrarLinha( var1 )
 ```
-
+## Tempo
+### CarimboHora
+#### Retorna um *número* que representa o valor em segundos que se passaram desde 01/01/1970. Pode ser usado para criar contagem temporal.
+´´´sh
+CarimboHora()
+```
+### CarimboMilissegundo
+#### Retorna um número que representa o valor em milissegundos que se passaram desde 01/01/1970. Pode ser usado para criar contagem temporal.
+```sh
+CarimboMilissegundo()
+```
+### Esperar
+#### Tarefa que pausa a execução do programa e espera um determinado tempo para voltar, representado pelo *número* no primeiro parâmetro em milissegundos.
+```sh
+Esperar( var1 )
+```
+### Pausa
+#### Tarefa que pausa a execução do programa e espera um determinado tempo para voltar, representado pelo *número* no primeiro parâmetro em milissegundos.
+´´´sh
+Pausa( var1 )
+´´´
