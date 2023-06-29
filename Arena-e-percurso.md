@@ -2,7 +2,8 @@
 
 Passar dos perigos e salvar as vitimas com um robô autônomo, que deverá reconhecer a arena sozinho por meio de seus sensores.
 
-Informações básicas:
+# Informações básicas:
+
 Caso o robô fique preso em algum ponto da arena ele pode ser reiniciado no último checkpoint (marcados por pequenos marcadores cilíndricos de
 cor laranja). O robô ganhará pontos quando alcançar novos checkpoints.
 Algum lugar no trajeto terá uma sala quadrada ou retangular (a Sala de Resgate). A entrada para essa sala será demarcada por uma fita de cor
@@ -13,7 +14,7 @@ Cada perigo será pontuado apenas uma vez por cada direção no percurso.Pontos 
 
 # Perigos do trajeto:
 
-## Desviar de obstáculos - 15 pontos
+### ### Desviar de obstáculos - 15 pontos
 Obstáculos são barreiras dentro de um determinado ladrilho que podem variar de cor e tamanho, forçando robô a desviar saindo da linha durante alguns instantes. Caso o robô desvie do obstáculo com sucesso será atribuído 15 pontos.
 Os obstáculos não devem ocupar mais de um ladrilho e têm altura máxima de ½ ladrilho. Após desviar de um obstáculo, o robô deve retornar obrigatoriamente à linha subsequente na arena, não sendo permitido escolher outra linha.
 O robô tem um tempo máximo de 50 segundos para retornar à linha após o desvio. Caso não consiga dentro desse limite, será considerado uma Falha de Progresso.
