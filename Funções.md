@@ -251,4 +251,31 @@ Inclinacao()
 ```sh
 Velocidade()
 ```
+## Leitura:Toque
+### Toque
+#### Retorna um *booleano* que representa o valor do sensor de toque de nome informado pelo *texto* no primeiro parâmetro.
+```sh
+Toque( var1 )
+```
+## Leitura:Ultra
+### TemAlgo
+#### Retorna um *booleano* que representa se o valor lido pelo sensor ultrassônico de nome informado pelo *texto* no primeiro parâmetro é maior que 0.
+```sh
+TemAlgo( var1 )
+```
+### Ultra
+#### Retorna um *número* que representa o distância lida pelo sensor ultrassônico de nome informado pelo *texto* no primeiro parâmetro.
+```sh
+Ultra( var1 )
+```
+### Ultrassonico
+#### Retorna um *número* que representa o distância lida pelo sensor ultrassônico de nome informado pelo *texto* no primeiro parâmetro.
+```sh
+Ultrassonico( var1 )
+```
+### UltraVeAlgo
+#### Retorna um *booleano* que representa se o valor lido pelo sensor ultrassônico de nome informado pelo *texto* no primeiro parâmetro é maior que 0.
+```sh
+UltraVeAlgo( var1 )
+```
 
