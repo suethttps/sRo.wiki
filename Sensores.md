@@ -11,22 +11,23 @@ Descrição: Se cor lida pelo sensor de cor de nome informado é diferente de pr
 Código
 
 ```
-Colorido( var1 ) 
+Colorido( var1 )
 ```
 
-Parâmetros
-Quantidade: 1 
+**Parâmetros**
+**Quantidade: 1**
+
 > **Prefix**: var1 <br>
 **Nome**: Nome do Componente <br>
 **Tipo**: Texto <br>
-**Descrição**: Nome do Componente do Robô 
+**Descrição**: Nome do Componente do Robô
 
 Exemplos
 
 ```
-Colorido("Nome do meu Sensor") 
+Colorido("Nome do meu Sensor")
 ```
-**Descrição**: Se cor lida pelo sensor de cor de nome "Nome do meu Sensor" é diferente de preto. 
+**Descrição**: Se cor lida pelo sensor de cor de nome "Nome do meu Sensor" é diferente de preto.
 
 ### Cor
 
@@ -42,7 +43,7 @@ Retorna um *texto* que representa o nome da cor lida pelo sensor de cor de nome 
 Código
 
 ```
-Cor( var1 ) 
+Cor( var1 )
 ```
 Parâmetros
 
@@ -50,17 +51,17 @@ Quantidade: 1
 
 
 > Prefix: var1
-Nome: Nome do Componente
-Tipo: Texto
-Descrição: Nome do Componente do Robô
+**Nome**: Nome do Componente
+**Tipo**: Texto
+**Descrição**: Nome do Componente do Robô
 
 Exemplos
 
-> 
+>
 ```
 Cor("Nome do meu Sensor")
 ```
-**Descrição**: Nome da cor lida pelo sensor de cor de nome "Nome do meu Sensor". 
+**Descrição**: Nome da cor lida pelo sensor de cor de nome "Nome do meu Sensor".
 
 ### CorAzul
 Retorna um *número* que representa a tonalidade de azul lida pelo sensor de cor de nome informado pelo *texto* no primeiro parâmetro.
@@ -74,11 +75,11 @@ Retorna um *número* que representa a tonalidade de azul lida pelo sensor de cor
 
 Código
 ```
-CorAzul( var1 ) 
+CorAzul( var1 )
 ```
 Parâmetros
 
-Quantidade: 1 
+Quantidade: 1
 
 > **Prefix**: var1 <br>
 **Nome**: Nome do Componente <br>
@@ -87,9 +88,9 @@ Quantidade: 1
 
 Exemplos
 ```
-CorAzul("Nome do meu Sensor") 
+CorAzul("Nome do meu Sensor")
 ```
-Descrição: Tonalidade de azul lida pelo sensor de cor de nome "Nome do meu Sensor". 
+Descrição: Tonalidade de azul lida pelo sensor de cor de nome "Nome do meu Sensor".
 
 
 ### CorVerde
@@ -102,17 +103,17 @@ Retorno
 
 Código
 ```
-CorVerde( var1 ) 
+CorVerde( var1 )
 ```
 Parâmetros
 
-Quantidade: 1 
+Quantidade: 1
 
-> 
+>
 Prefix: var1 <br>
-Nome: Nome do Componente <br>
-Tipo: Texto <br>
-Descrição: Nome do Componente do Robô <br>
+**Nome**: Nome do Componente <br>
+**Tipo**: Texto <br>
+**Descrição**: Nome do Componente do Robô <br>
 
 Exemplos
 
@@ -130,74 +131,55 @@ Retorno
 
 Código
 
-```CorVermelho( var1 ) 
+```CorVermelho( var1 )
 
 ```
 
 Parâmetros
 
-Quantidade: 1 
+Quantidade: 1
 
-> 
-Prefix: var1
-Nome: Nome do Componente
-Tipo: Texto
-Descrição: Nome do Componente do Robô
+>
+**Prefix**: var1
+**Nome**: Nome do Componente
+**Tipo**: Texto
+**Descrição**: Nome do Componente do Robô
 
 Exemplos
 
 ```
-CorVermelho("Nome do meu Sensor") 
+CorVermelho("Nome do meu Sensor")
 ```
-**Descrição**: Tonalidade de vermelho lida pelo sensor de cor de nome "Nome do meu Sensor". 
-
-
-<br>
-<br>
+**Descrição**: Tonalidade de vermelho lida pelo sensor de cor de nome "Nome do meu Sensor".
 
 
 
+## Toque
+Retorna um *booleano* que representa o valor do sensor de toque de nome informado pelo *texto* no primeiro parâmetro
 
-
-
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-
-## Sensor de Luz
-
-### Luminosidade:
-
-Retorna um número que que irá representar a intensidade de luz que o sensor de cor que será informado por *nomesensor* no primeiro parâmetro.
-
+**
 **Retorno**
 
-**Tipo:** Número.
+**Tipo**: Booleano
 
-**Descrição:** Intensidade de luz lida pelo sensor de cor de nome informado.
+**Descrição**: Valor do sensor de toque de nome informado.
+Código
 
-**Código**
 ```
-Luminosidade ( var1 )
+Toque( var1 )
 ```
-**PARÂMETROS**
+Quantidade: 1
 
-**Quantidade:** 1
+>
+Prefix: var1
+**Nome**: Nome do Componente
+**Tipo**: Texto
+**Descrição**: Nome do Componente do Robô
 
-> Prefix: var1 <br>
- Nome: Nome do Componente <br>
- Tipo: Texto <br>
- Descrição: Nome do Componente do Robô
+Exemplos
 
-EXEMPLOS
-Luminosidade("Nome do meu Sensor")
-
-Descrição: Intensidade de luz lida pelo sensor de cor de nome "Nome do meu Sensor".
-
-
-Luz
-REDUC
-Retorna um *número* que representa a intensidade de luz lida pelo sensor de cor de nome informado pel# Classes dos componentes
+```
+Toque("Nome do meu Sensor")
+```
+**Descrição**: Valor do sensor de toque de nome "Nome do meu Sensor".
+Parâmetros
