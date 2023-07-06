@@ -141,3 +141,8 @@ A Rotina também se encerra após 5 minutos (300 segundos), parando qualquer exe
 A pontuação final será dada como o inteiro mais próximo do resultado calculado a partir da fórmula abaixo:
 Pontuação = (Pontuações do Trajeto) x (Multiplicadores de Resgate*)
 Multiplicação de todos os multiplicadores obtidos.
+
+# Condições de Ambiente
+As condições da arena na competição podem ser diferentes das condições da arena no treino. Uma das condições que pode estar diferente é a iluminação. A iluminação muda de acordo com o horário da arena. Uma iluminação diferente pode influenciar no funcionamento dos sensores.
+A calibragem dos sensores pode ser feita antes da participação da equipe. Porém, não será possível mexer na programação do robô após o começo da prova.
+Outra condição de ambiente é a imperfeição de elementos da arena, que sofrem pequenas aleatorizações pelo simulador como parte da randomização de ambiente.
