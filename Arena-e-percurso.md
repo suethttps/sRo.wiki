@@ -79,6 +79,19 @@ A colocação do Kit de Resgate na linha do trajeto não necessariamente estará
 São dados quando vítimas e o Kit de Resgate são entregues na Área de Resgate, isso é, estão completamente dentro da área segura (vermelha ou verde) e não estão mais em contato com o robô, onde são removidos para não atrapalhar a execução. 
 Multiplicadores são acumulados e multiplicados pela pontuação total ao fim da execução do desafio.
 
+**Resgate de Vítimas - Nível 1 e 2:**
+Resgate de uma vítima viva entregue na área de resgate Verde - ×1.3
+Resgate de uma vítima morta entregue na área de resgate Vermelha - ×1.3
+Resgate de uma vítima viva ou morta entregue na área de resgate invertida - ×1.1
+
+**Entrega de Kit de Resgate na área de Resgate Verde - Nível 1 e 2:**
+Kit de Resgate Dificuldade 2 (kit na linha) - ×1.3
+Kit de Resgate Dificuldade 1 (kit no robô) - ×1.6
+
+**Entrega de Kit de Resgate na área de Resgate Vermelha - Nível 1 e 2:**
+Kit de Resgate Dificuldade 2 (kit na linha) -× 1.1
+Kit de Resgate Dificuldade 1 (kit no robô) - ×1.2
+
 ### Falhas de progresso
 São eventos induzidos manualmente pelo botão de nova tentativa pela equipe.
 Cada falha de progresso será contabilizada uma nova tentativa no ultimo checkpoint alcançado.
