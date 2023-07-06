@@ -32,6 +32,3 @@ Descrição: Intensidade de luz lida pelo sensor de cor de nome "Nome do meu Sen
 Luz
 REDUC
 Retorna um *número* que representa a intensidade de luz lida pelo sensor de cor de nome informado pel# Classes dos componentes
-## Sensor de Cor
-
-# Classes dos componentes
