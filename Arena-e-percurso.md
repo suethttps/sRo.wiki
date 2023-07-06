@@ -92,7 +92,7 @@ Kit de Resgate Dificuldade 1 (kit no robô) - ×1.6
 Kit de Resgate Dificuldade 2 (kit na linha) -× 1.1
 Kit de Resgate Dificuldade 1 (kit no robô) - ×1.2
 
-### Falhas de progresso
+# Falhas de progresso
 São eventos induzidos manualmente pelo botão de nova tentativa pela equipe.
 Cada falha de progresso será contabilizada uma nova tentativa no ultimo checkpoint alcançado.
 
@@ -110,7 +110,7 @@ A partir da terceira tentativa a equipe terá como opção continuar a execuçã
 O kit de resgate será mantido na mesma posição (até mesmo dentro do robô) quando ocorre uma Falha de Progresso.
 Após uma Falha de Progresso, comportamentos relacionados às falhas descritos nos Perigos do trajeto serão realizados.
 
-### Checkpoint
+# Checkpoint
 Um checkpoint é um ladrilho demarcado no qual o robô será manualmente colocado após uma Falha de Progresso.
 Checkpoints não estarão posicionados em ladrilhos que possuem elementos pontuáveis.
 O Ladrilho de Início em si é um checkpoint no qual o robô inicia-se.
@@ -118,11 +118,11 @@ Um marcador de checkpoint é um pequeno objeto cilíndrico de cor laranja usado 
 O número de checkpoints e seus locais será predeterminado pelo elaborador do desenho da arena.
 O checkpoint será considerado alcançado quando o robô entrar no ladrilho em questão.
 
-### Pontuação de Checkpoints
+# Pontuação de Checkpoints
 Quando um robô alcança um Ladrilho Checkpoint ele ganhará pontos para cada ladrilho que passou desde o último checkpoint.
 A pontuação por ladrilho dependerá de quantas tentativas o robô fez para alcançar o checkpoint.
 
-### Rotina
+# Rotina
 A Rotina inicia-se quando a equipe decide executar sua programação.
 O robô então é posicionado no Ladrilho de Início e deve começar a navegar o trajeto, superando os perigos, realizando o resgate de vítimas e a entrega do kit de resgate.
 A trajetória das linhas oficiais de cada etapa da competição não será divulgada previamente em hipótese alguma. Assim, a capacidade do robô seguir um caminho desconhecido faz parte do desafio.
@@ -132,12 +132,12 @@ O tempo de execução da Rotina é de 5 minutos.
 Alguns elementos (como curvas, tamanho de obstáculos e outras pequenas alterações) podem ser alterados anteriormente ao início da Rotina, para evitar pré-mapeamento do desenho.
 O robô não será alterado durante a Rotina, incluindo o posicionamento de seus componentes como o Atuador.
 
-### Fim da rotina
+# Fim da rotina
 A equipe pode optar para parar a Rotina a qualquer momento.
 A pontuação e multiplicadores a serem consideradas sejam aquelas obtidas até o momento da desistência total. 
 A Rotina também se encerra após 5 minutos (300 segundos), parando qualquer execução independente do local.
 
-### Pontuação final
+# Pontuação final
 A pontuação final será dada como o inteiro mais próximo do resultado calculado a partir da fórmula abaixo:
 Pontuação = (Pontuações do Trajeto) x (Multiplicadores de Resgate*)
 Multiplicação de todos os multiplicadores obtidos.
